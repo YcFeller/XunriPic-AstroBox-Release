@@ -1,8 +1,8 @@
 {
   "name": "寻日图库同步助手",
   "icon": "icon.png",
-  "version": "1.1.2",
-  "description": "将本机与云端照片发送到寻日图库，管理手环照片和分类。",
+  "version": "1.2.0",
+  "description": "同步照片与漫画到寻日图库，整理漫画原稿、预览阅读效果并管理手环内容。",
   "author": "ycfeller",
   "website": "https://github.com/YcFeller/XunriPic",
   "entry": "xunripic_astrobox.wasm",
